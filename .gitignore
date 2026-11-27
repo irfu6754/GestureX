@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Downloaded model binaries
+data/*.task
+
+# macOS & IDE files
+.DS_Store
+.vscode/
+.idea/
